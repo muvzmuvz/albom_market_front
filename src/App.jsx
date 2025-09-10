@@ -19,7 +19,7 @@ function App() {
             console.error("Ошибка поиска:", error);
         }
     };
-//asdasd
+
     return (
         <BrowserRouter>
             <Header onSearch={handleSearch} isLoggedIn={loggedIn} />
